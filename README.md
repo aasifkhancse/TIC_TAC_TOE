@@ -29,7 +29,7 @@ Tic-Tac-Toe/
 
 1. Clone the Repository
 
-```git clone https://github.com/your-username/Tic-Tac-Toe.git```
+```git clone https://github.com/aasifkhancse/TIC_TAC_TOE.git```
 
 2. Navigate to the Project Directory
 
