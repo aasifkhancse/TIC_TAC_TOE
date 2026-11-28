@@ -22,7 +22,7 @@ A simple, interactive, two-player Tic Tac Toe game developed using the C program
 ```
 Tic-Tac-Toe/
 │
-├── tic_tac_toe.c
+├── main.c
 └── README.md
 ```
 🚀 How to Run the Project
