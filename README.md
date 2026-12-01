@@ -29,7 +29,7 @@ Tic-Tac-Toe/
 
 1. Clone the Repository
 
-```git clone https://github.com/aasifkhancse/TIC_TAC_TOE.git```
+```git clone https://github.com/aasifkhancse/Tic-Tac-Toe.git```
 
 2. Navigate to the Project Directory
 
@@ -39,17 +39,17 @@ Tic-Tac-Toe/
 
 Using GCC:
 
-```gcc main.c -o main```
+```gcc main.c -o game```
 
 4. Run the Game
 
 Windows:
 
-```main.exe```
+```game.exe```
 
 Linux / macOS:
 
-```./main.c```
+```./game.c```
 
 🎯 How to Play
 
